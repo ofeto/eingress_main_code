@@ -1,0 +1,45 @@
+<div class="security-content">
+  <!-- <div class="upper">
+    <div class="logins-today pointer" (click)="redirectToReports()">
+      <span>Logins Today</span>
+      <div class="count">{{ LoginsToday }}</div>
+    </div>
+    <div class="not-on-site">
+      <span>Not on site</span>
+      <div class="count">{{ NotOnSite }}</div>
+    </div>
+    <div class="total pointer" (click)="redirectToUsers()">
+      <span>Unregistered Biometrics</span>
+      <div class="count">{{ noBio }}</div>
+    </div>
+  </div> -->
+  <div class="lower">
+    <div class="activity" #activityContainer>
+      <span class="activity-text">Month of {{xAxisLabel}} Activity Chart</span>
+
+      <div class="activity-content">
+        <ngx-charts-bar-vertical-2d
+          [view]="[chartWidth, chartHeight]"
+          [scheme]="colorScheme"
+          [results]="multi"
+          [showDataLabel]="showDataLabel"
+          [gradient]="gradient"
+          [barPadding]="barPadding"
+          [groupPadding]="groupPadding"
+          [wrapTicks]="wrapTicks"
+          [xAxis]="showXAxis"
+          [yAxis]="showYAxis"
+          [yScaleMax]="yScaleMax"
+          [showXAxisLabel]="showXAxisLabel"
+          [showYAxisLabel]="showYAxisLabel"
+          [xAxisTickFormatting]="xAxisTickFormatting"
+          [yAxisTickFormatting]="yAxisTickFormatting"
+          (select)="onSelect($event)"
+          (activate)="onActivate($event)"
+          (deactivate)="onDeactivate($event)"
+        >
+        </ngx-charts-bar-vertical-2d>
+      </div>
+    </div>
+  </div>
+</div>

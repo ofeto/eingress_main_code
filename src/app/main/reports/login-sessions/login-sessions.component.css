@@ -1,0 +1,144 @@
+.session {
+    display: grid;
+    grid-template-columns: 33% 33% 33%;
+    border-bottom: 1px solid var(--background);
+    height: 60px;
+    align-items: center;
+}
+
+.day {
+    grid-column: 1 / 2;
+}
+
+.date {
+    grid-column: 2 / 3;
+    width: 94px;
+    height: 24px;
+}
+
+.time {
+    grid-column: 3 / 4;
+
+}
+
+.day{
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    width: Hug (65px)px;
+    height: Hug (24px)px;
+
+}
+
+.date, .time{
+
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    text-align: left;
+    padding-left: 30px;
+
+}
+
+.date-header, .time-header{
+    width: 39px;
+    height: 24px;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: left;
+    padding-left: 30px;
+}
+
+.day-header{
+    width: 39px;
+    height: 24px;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+    text-align: left;
+}
+
+.no-login{
+    display: flex;
+    height: 50vh;
+    align-items: center;
+    justify-content: center;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: 500;
+    line-height: 24px;
+}
+
+.table-header {
+    display: grid;
+    align-items: center;
+    position: sticky;
+    grid-template-columns: 33% 33% 33%;
+    height: 30px;
+    color: #464646;
+    top: 0;
+    background-color: #f8fbff;
+}
+
+.table {
+    display: grid;
+    width: 100%;
+    max-height: calc(100% - 40px);
+    grid-template-rows: auto;    
+    overflow-y: auto;
+
+}
+
+.table-header, .table-body {
+    display: contents; /* Ensure rows/cells align with grid */
+}
+
+.table-header {
+    display: grid;
+    align-items: center;
+    grid-template-columns: 33% 33% 33%;
+    color: #464646;
+    position: sticky;
+    top: 0;
+    background-color: #f8fbff;
+}
+
+.table-body {
+    display: block;
+    /* max-height: 55vh; */
+    height: auto;
+    overflow-y: auto;
+    color: #464646;
+    font-family: Poppins;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+}
+
+
+@media screen and (max-width: 1300px) {
+    .table {
+        max-height: 220px;
+        overflow-y: auto;
+    }
+}
+
+@media screen and (max-width: 1000px) {
+    p {
+        font-size: .8rem;
+    }
+}
+
+
+@media screen and (max-width: 750px) {
+    p {
+        font-size: .8rem;
+    }
+}

@@ -1,0 +1,46 @@
+.profile {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    height: auto;
+}
+
+h1 {
+    display: flex;
+    font-size: 1rem;
+    color: #464646;
+    margin: 0;
+    cursor: pointer; 
+    user-select: none;
+    transition: transform 0.3s ease;
+  }
+  
+  h1:hover {
+    transform: scale(1.1);
+  }
+  
+  h1.active {
+    transform: scale(1.1);
+  }
+
+ 
+  
+  
+  @media screen and (max-width:925px) {
+    .profile{
+      width: 925px;
+    }
+  }
+  
+  @media screen and (max-width: 800px) {
+    .profile {
+      width: 800px;
+    }
+  }
+  
+  @media screen and (max-width: 500px) {
+    .profile {
+      border-radius: 5px;
+    }
+  }
